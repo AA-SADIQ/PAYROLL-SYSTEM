@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <p id="count">0</p>
+    <button id="btn">Increase</button>
+    <button id="btns">Reset</button>
+    <button id="btn2">Decrease</button>
+    <button id="btn3">Check Age</button>
+    <label for="">Enter Num</label>
+    <input type="number" id="numInput" placeholder="enter num" />
+    <p id="Result"></p>
+    <button id="checkNum">checkNum</button>
+
+    <script>
+      // const moveRight=document.getElementById("box1");
+      // checkbox.addEventListener("click", ()=> {
+      //   const moveRight=
+      // })
+      //     const check = document.getElementById("Result");
+      //   const checkbtn = document.getElementById("checkNum");
+      //   checkbtn.addEventListener("click", () => {
+      //     const num = parseInt(document.getElementById("numInput").value);
+
+      //     if (num % 2 == 0) {
+      //       check.innerText = "Even Number";
+      //     } else {
+      //       check.innerText = "Odd Number";
+
+      //     }
+      //   });
+      let value = 0;
+      const Display = document.getElementById("count");
+      const Button = document.getElementById("btn");
+      const Button1 = document.getElementById("btns");
+      const Button2 = document.getElementById("btn2");
+
+      Button.addEventListener("click", () => {
+        value++;
+        Display.innerText = value;
+      });
+      Button1.addEventListener("click", () => {
+        value = 0;
+        Display.innerText = value;
+      });
+      Button2.addEventListener("click", () => {
+        value--;
+        Display.innerText = value;
+      });
+
+      //   const name = "Alice";
+      //   const greeting = `Hello, ${name}!`;
+      //   console.log(greeting);
+
+      // const a = 5;
+      // const b = 10;
+      // const sum = `The sum of {a} and {b}, ${a + b}`;
+      // console.log(sum);
+    </script>
+  </body>
+</html>

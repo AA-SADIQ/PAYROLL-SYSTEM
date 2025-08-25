@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Login</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <!-- <h1 class="text-3xl font-bold text-red-500 text-center mt-200">LOGIN PAGE</h1> -->
+
+    <form class="flex">
+        <div class="bg-blue-500 h-screen w-1/2"> <!-- this code controls the left side -->
+            <!-- Image Goes Here -->
+            <img src="/Images/luke-moss-1sfT_-cOFX0-unsplash.jpg" alt="Login Image" class="w-full h-full object-cover">
+            <!-- Controls the picture -->
+        </div>
+
+        <!-- form goes here -->
+        <!-- Controls the right side -->
+        <div class="space-y-20 bg-blue-300 h-screen w-1/2 flex flex-col items-center justify-center">
+
+            <div class="w-full space-y-3 max-w-md mt-auto">
+                <h1 class="text-2xl font-bold text-center mb-4">LOGIN🔒</h1>
+                <!-- Controls the Email -->
+                <div class="flex flex-col space-y-3 w-full">
+                    <label for="" class="text-sm">EMAIL ADDRESS<span class="text-red-600">*</span></label>
+                    <input type="text" placeholder="INPUT YOUR REGISTERED EMAIL" class="border w-full
+                 border-blue-400 rounded-lg p-2 m-0 placeholder:pl-0" />
+                </div>
+
+
+                <!-- Controls the Password -->
+                <div class="flex flex-col space-y-3 w-full">
+
+                    <label for="" class="text-sm">PASSWORD<span class="text-red-600">*</span></label>
+                    <input type="password" placeholder="INPUT PASSWORD" class="border w-full
+                     border-blue-400 rounded-lg p-2 m-0 placeholder:pl-0" />
+
+                </div>
+                <!-- Controls the Remember Me & Forgot Password -->
+                <div class="flex justify-between w-full">
+                    <div class="flex space-x-2 items-center">
+                        <input type="checkbox">
+                        <label for="">Remember Me</label>
+                    </div>
+                    <a href="/Reset Password.html" a class="hover:text-red-600 underline">Forgot Password?</a>
+                </div>
+                <!-- Controls the Login Button section -->
+                <button class="w-full bg-gray-200 rounded-lg h-7">Login</button>
+                <!-- Controls Or Login With section -->
+                <div class="flex flex-row justify-between items-center">
+                    <hr class="w-1/3 border-gray-400">
+                    <span class="">Or Login with</span>
+                    <hr class="w-1/3 border-gray-400">
+                </div>
+                <div class="flex justify-between items-center space-x-2">
+                    <button class="border border-gray-400 rounded-lg px-4 py-2 w-1/2">
+                        <img src="/Images/googlepngnew.png" alt="" class="inline-block size-4">
+                        <span>Google</span>
+                    </button>
+                    <button class="border border-gray-400 rounded-lg px-4 py-2 w-1/2">
+                        <img src="/Images/Applebgnew.png" alt="" class="inline-block size-4">
+                        <span>Apple</span>
+                    </button>
+                </div>
+                <!-- Controls the Create Account Section -->
+                <div class="flex space-x-2">
+                    <p>Don't have an Account?</p>
+                    <a href="/Employee.html" class="hover:text-red-700"> Create an Account</a>
+                </div>
+
+            </div>
+            <div class="flex justify-center space-x-3 text-center text-[10px] text-black mt-60">
+
+                <p>©2025 HRDashboard All Rights Reserved</p>
+                <a href="/Terms and Conditions.html" class="hover: text-red-700 ">Terms and Conditions</a>
+                <a href="/Privacy Policy.html" class="hover: text-red-700">Privacy Policy</a>
+
+
+            </div>
+        </div>
+    </form>
+
+</body>
+
+</html>

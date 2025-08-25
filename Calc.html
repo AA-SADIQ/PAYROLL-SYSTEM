@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-300 flex items-center justify-center min-h-screen">
+    <div class="bg-black p-6 rounded-lg shadow-lg w-80">
+      <p class="bg-blue-300 text-2xl font-bold mb-6 items-center">
+        MARKET CALCULATOR
+      </p>
+      <input
+        type="text"
+        id="display"
+        disabled
+        class="w-full text-right text-2xl p-3 border rounded mb-4 bg-gray-300"
+      />
+
+      <div class="grid grid-cols-4 gap-3">
+        <!-- Row 1 -->
+        <button onclick="append('7')" class="btn rounded-lg bg-slate-500">
+          7
+        </button>
+        <button onclick="append('8')" class="btn rounded-lg bg-slate-500">
+          8
+        </button>
+        <button onclick="append('9')" class="btn rounded-lg bg-slate-500">
+          9
+        </button>
+        <button onclick="append('/')" class="btn rounded-lg bg-yellow-400">
+          ÷
+        </button>
+
+        <!-- Row 2 -->
+        <button onclick="append('4')" class="btn rounded-lg bg-slate-500">
+          4
+        </button>
+        <button onclick="append('5')" class="btn rounded-lg bg-slate-500">
+          5
+        </button>
+        <button onclick="append('6')" class="btn rounded-lg bg-slate-500">
+          6
+        </button>
+        <button onclick="append('*')" class="btn rounded-lg bg-yellow-400">
+          ×
+        </button>
+
+        <!-- Row 3 -->
+        <button onclick="append('1')" class="btn rounded-lg bg-slate-500">
+          1
+        </button>
+        <button onclick="append('2')" class="btn rounded-lg bg-slate-500">
+          2
+        </button>
+        <button onclick="append('3')" class="btn rounded-lg bg-slate-500">
+          3
+        </button>
+        <button onclick="append('-')" class="btn rounded-lg bg-yellow-400">
+          −
+        </button>
+
+        <!-- Row 4 -->
+        <button onclick="append('0')" class="btn rounded-lg bg-slate-500">
+          0
+        </button>
+        <button onclick="append('.')" class="btn rounded-lg bg-slate-500">
+          .
+        </button>
+        <button
+          onclick="calculate()"
+          class="btn rounded-lg bg-green-400 col-span-1"
+        >
+          =
+        </button>
+        <button onclick="append('+')" class="btn rounded-lg bg-yellow-400">
+          +
+        </button>
+
+        <!-- Row 5 -->
+        <button
+          onclick="clearDisplay()"
+          class="btn bg-red-500 text-white col-span-1"
+        >
+          CE
+        </button>
+        <button onclick="clear()" class="btn bg-red-500 text-white col-span-1">
+          C
+        </button>
+      </div>
+    </div>
+
+    <script>
+      const display = document.getElementById("display");
+      function append(value) {
+        document.getElementById("display").value += value;
+      }
+
+      function clearDisplay() {
+        document.getElementById("display").value = "";
+      }
+      function clear() {
+        display.value = display.value.slice(0, -1);
+      }
+
+      function calculate() {
+        try {
+          const result = eval(document.getElementById("display").value);
+          document.getElementById("display").value = result;
+        } catch {
+          document.getElementById("display").value = "Error";
+        }
+      }
+    </script>
+
+    <style>
+      .btn {
+        @apply bg-gray-200 text-xl py-3 rounded hover:bg-gray-900 transition;
+      }
+    </style>
+  </body>
+</html>
